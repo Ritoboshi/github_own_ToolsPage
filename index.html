@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f8fc" />
+    <meta name="description" content="工作流工具箱，提供 SVN_CSV、图集和 Unity 预制体工作流工具。" />
+    <title>工作流工具箱 · Workflow Lab</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="回到首页">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 30 30" fill="none"><path d="M5 8.25C5 6.455 6.455 5 8.25 5h13.5C23.545 5 25 6.455 25 8.25v13.5C25 23.545 23.545 25 21.75 25H8.25C6.455 25 5 23.545 5 21.75V8.25Z" fill="currentColor"/><path d="M10 10.25h10M10 15h6.8M10 19.75h4.2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="20.2" cy="19.65" r="2.3" fill="#B9F3DE"/></svg></span>
+          <span class="brand-copy"><strong>工作流工具箱</strong><small>WORKFLOW LAB</small></span>
+        </a>
+        <nav class="site-nav" aria-label="主导航"><a href="#tools">工具目录</a></nav>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span>个人工具发布站 · GitHub Pages Ready</p>
+            <h1 id="hero-title"><span>把重复工作交给工具，</span><em>把时间留给真正重要的事。</em></h1>
+            <p class="hero-intro">这里提供 SVN_CSV、图集资源和 Unity 预制体工作流工具，版本说明和下载入口都集中在当前页面。</p>
+            <div class="hero-actions"><a class="button primary" href="#tools">浏览工具 <b>↓</b></a></div>
+            <div class="hero-stats"><div><strong>3</strong><small>可用工具</small></div><div><strong>Windows</strong><small>运行平台</small></div><div><strong>持续</strong><small>版本更新</small></div></div>
+          </div>
+          <div class="hero-showcase" aria-label="最新版本预览"><i class="orb orb-one"></i><i class="orb orb-two"></i><div class="release-window"><div class="window-bar"><span class="window-dots">● ● ●</span><span>release / latest</span><b>● live</b></div><div class="release-preview"><label><i></i>LATEST RELEASE</label><div class="preview-title"><span class="symbol blue">ID</span><div><h2>SVN_CSV 改动 ID 提取工具</h2><p>从 SVN 和 CSV 工作流中提取改动 ID</p></div></div><div class="pills"><span>v3.0.0</span><span>Windows</span><span>EXE</span></div><div class="release-note"><b>↗</b>SVN 查询 · CSV 处理 · 改动 ID 提取</div><div class="fake-lines"><i></i><i></i><i></i></div></div></div></div>
+        </section>
+
+        <section class="section tools-section" id="tools" aria-labelledby="tools-title">
+          <div class="section-head"><div><label>TOOL CATALOG</label><h2 id="tools-title">工具目录</h2></div><p>按工作场景整理，找到工具后直接进入对应版本的下载页。</p></div>
+          <div class="toolbar"><label class="search"><span>⌕</span><input id="tool-search" type="search" placeholder="搜索工具名称、功能或标签" autocomplete="off" /><kbd>/</kbd></label><div class="filters" id="filter-list" role="group" aria-label="工具分类"></div></div>
+          <div class="tool-grid" id="tool-grid"></div>
+          <div class="no-results" id="no-results" hidden><strong>⌁</strong>没有找到匹配的工具，换个关键词试试。</div>
+        </section>
+
+      </main>
+      <footer><span>© 2026 Workflow Lab</span><i>·</i><span>Built for focused work</span><a href="#top">回到顶部 ↑</a></footer>
+    </div>
+    <dialog id="detail-dialog"><button id="dialog-close" type="button" aria-label="关闭">×</button><div id="dialog-content"></div></dialog>
+  </body>
+</html>
